@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adeeb Ahmad Mir | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="container nav">
+        <div class="logo">AAM</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </nav>
+</header>
+
+<section id="hero" class="hero">
+    <div class="container hero-content">
+        <h1>Adeeb Ahmad Mir</h1>
+        <h2>Frontend Developer</h2>
+        <p>Crafting modern, responsive and high-performance web experiences.</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </div>
+</section>
+
+<section id="about" class="about section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am a passionate frontend developer focused on building clean,
+            user-friendly and responsive websites. I enjoy solving problems,
+            learning new technologies and delivering high-quality digital solutions.
+        </p>
+    </div>
+</section>
+
+<section id="projects" class="projects section">
+    <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-grid">
+
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x250" alt="Project 1">
+                <h3>Business Website</h3>
+                <p>Responsive business website with modern UI and optimized performance.</p>
+                <span class="tech">HTML, CSS, JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x250" alt="Project 2">
+                <h3>Landing Page</h3>
+                <p>Interactive landing page with smooth layout and clean structure.</p>
+                <span class="tech">Flexbox, Grid</span>
+            </div>
+
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x250" alt="Project 3">
+                <h3>Portfolio Template</h3>
+                <p>Modern portfolio template built with responsive design principles.</p>
+                <span class="tech">Responsive Design</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact section">
+    <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form id="contact-form" novalidate>
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Your Email" required>
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                <small class="error"></small>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+            <p id="form-success" class="success-message"></p>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Adeeb Ahmad Mir | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
